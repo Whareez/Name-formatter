@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Name formatter</title>
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <div class="container form">
+      <h1>Name formatter</h1>
+      <form method="post" action="/format-name" id="myForm">
+        <label for="firstName">Enter your first name:</label><br />
+        <input
+          type="text"
+          id="firstName"
+          name="firstName"
+          required
+        /><br /><br />
+
+        <label for="lastName">Enter your last name:</label><br/>
+        <input type="text" id="lastName" name="lastName" required /><br/><br/>
+        <input type="submit" value="Format Name" id="submit" />
+
+        <div class="displayFormatter" id="displayFormatter">
+            <p></p>
+        </div>
+      </form>
+    </div>
+
+    <script src="./index.js"></script>
+  </body>
+</html>
